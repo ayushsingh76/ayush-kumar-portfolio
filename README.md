@@ -8,7 +8,7 @@ A responsive personal portfolio showcasing Ayush Kumar's data analytics skills, 
 - Responsive styling with Tailwind CSS and custom CSS
 - Interactive Three.js analytics scene with orbiting data nodes, a crystalline core, and a floating 3D chart
 - Interactive skills and project cards rendered with JavaScript
-- Resume link to `Ayush_Kumar.pdf`
+- Resume link to `Ayush_Kumar_Resume.pdf`
 
 ## Tech Stack
 
@@ -50,7 +50,7 @@ Then visit [http://localhost:8000](http://localhost:8000).
 ```text
 .
 ├── index.html       # Portfolio page, styles, and scripts
-├── Ayush_Kumar.pdf  # Resume linked from the page
+├── Ayush_Kumar_Resume.pdf  # Resume linked from the page
 └── README.md
 ```
 
