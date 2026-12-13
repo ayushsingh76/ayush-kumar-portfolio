@@ -5,19 +5,17 @@ A responsive personal portfolio showcasing Ayush Kumar's data analytics skills, 
 ## Features
 
 - Single-page layout with About, Skills, Projects, Education, and Contact sections
-- Responsive styling with Tailwind CSS and custom CSS
-- Interactive Three.js analytics scene with orbiting data nodes, a crystalline core, and a floating 3D chart
-- Interactive skills and project cards rendered with JavaScript
+- Responsive layout built with plain HTML and CSS
+- Lightweight CSS chart and subtle motion effects, with reduced-motion support
+- No JavaScript libraries, build step, or external assets required
 - Resume link to `Ayush_Kumar_Resume.pdf`
 
 ## Tech Stack
 
-- HTML, CSS, and vanilla JavaScript
-- [Tailwind CSS Play CDN](https://tailwindcss.com/docs/installation/play-cdn)
-- [Three.js](https://threejs.org/) r128
-- Google Fonts: Inter and Space Grotesk
+- HTML and CSS
+- System fonts and native CSS animations
 
-The CSS framework, 3D library, and fonts are loaded from external CDNs, so an internet connection is needed for the complete visual experience.
+The portfolio is self-contained and does not need an internet connection to load its layout or animations.
 
 ## Run Locally
 
@@ -49,7 +47,7 @@ Then visit [http://localhost:8000](http://localhost:8000).
 
 ```text
 .
-├── index.html       # Portfolio page, styles, and scripts
+├── index.html       # Self-contained portfolio page and styles
 ├── Ayush_Kumar_Resume.pdf  # Resume linked from the page
 └── README.md
 ```

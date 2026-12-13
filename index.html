@@ -1,287 +1,458 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Ayush Kumar | Data Analyst</title>
-<meta name="description" content="Ayush Kumar — Data Analyst. Transforming raw data into meaningful business insights."/>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com" defer></script>
-<style>
-:root{--blue:#00d4ff;--violet:#8b5cff;--cyan:#22d3ee}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#030308;color:#e7ecf5;font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
-h1,h2,h3,.display{font-family:'Space Grotesk',system-ui,sans-serif}
-::selection{background:rgba(0,212,255,.25)}
-::-webkit-scrollbar{width:8px}
-::-webkit-scrollbar-track{background:#05070d}
-::-webkit-scrollbar-thumb{background:linear-gradient(#00d4ff,#8b5cff);border-radius:99px}
-.glass{background:linear-gradient(135deg,rgba(18,24,42,.72),rgba(8,11,20,.58));border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
-.glow{text-shadow:0 0 18px rgba(0,212,255,.45),0 0 55px rgba(139,92,255,.22)}
-.grid-bg{background-image:linear-gradient(rgba(0,212,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,.055) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(circle at 50% 30%,black,transparent 78%);-webkit-mask-image:radial-gradient(circle at 50% 30%,black,transparent 78%)}
-.btn-primary{background:linear-gradient(90deg,#00d4ff,#8b5cff);color:#000;font-weight:600;border-radius:999px;padding:14px 30px;transition:.3s;border:0;cursor:pointer}
-.btn-primary:hover{box-shadow:0 0 25px rgba(0,212,255,.45),0 0 70px rgba(139,92,255,.25);transform:translateY(-2px)}
-.btn-ghost{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:#fff;border-radius:999px;padding:14px 30px;transition:.3s;cursor:pointer;text-decoration:none;display:inline-block}
-.btn-ghost:hover{border-color:rgba(0,212,255,.45);color:#00d4ff;transform:translateY(-2px)}
-.card{border-radius:24px;padding:32px;transition:.35s}
-.card:hover{transform:translateY(-6px);border-color:rgba(0,212,255,.35);box-shadow:0 30px 80px -30px rgba(0,212,255,.25)}
-.card[data-tilt]{position:relative;transform-style:preserve-3d;will-change:transform;transition:transform .18s ease-out,border-color .35s,box-shadow .35s}
-.card[data-tilt]::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--pointer-x,50%) var(--pointer-y,50%),rgba(0,212,255,.16),transparent 42%);transition:opacity .25s}
-.card[data-tilt]:hover::after{opacity:1}
-.card[data-tilt]>*{transform:translateZ(14px)}
-.skill-card{position:relative;display:flex;align-items:center;gap:16px;min-height:120px;padding:24px;overflow:hidden}
-.skill-card::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,var(--blue),var(--violet));opacity:.65;transition:opacity .3s}
-.skill-card:hover::before{opacity:1}
-.skill-mark{display:grid;place-items:center;flex:0 0 48px;height:48px;border:1px solid rgba(0,212,255,.2);border-radius:16px;background:linear-gradient(135deg,rgba(0,212,255,.13),rgba(139,92,255,.12));color:#67e8f9;font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:700}
-.skill-name{margin:0;line-height:1.25}
-.chip{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);padding:6px 14px;border-radius:999px;font-size:12px;color:#cbd5e1}
-.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1)}
-.reveal.in{opacity:1;transform:none}
-.cursor{position:fixed;top:0;left:0;width:28px;height:28px;border:1px solid rgba(0,212,255,.6);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s;mix-blend-mode:screen}
-.cursor.big{width:56px;height:56px;background:rgba(0,212,255,.1)}
-@media(max-width:768px){.cursor{display:none}}
-.timeline-line{position:absolute;left:6px;top:10px;bottom:12px;width:2px;background:linear-gradient(180deg,#00d4ff,#8b5cff 75%,transparent 100%)}
-.dot{position:absolute;left:0;top:6px;width:14px;height:14px;border-radius:50%;background:#030308;border:2px solid #00d4ff;box-shadow:0 0 14px rgba(0,212,255,.65);display:flex;align-items:center;justify-content:center}
-.dot::after{content:'';width:4px;height:4px;border-radius:50%;background:#00d4ff;box-shadow:0 0 6px #00d4ff}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}.cursor{display:none}.card[data-tilt]{will-change:auto;transition:none}.card[data-tilt]::after{display:none}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ayush Kumar — Data Analyst turning raw data into meaningful business insights.">
+  <meta name="theme-color" content="#0b1120">
+  <title>Ayush Kumar | Data Analyst</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #0b1120;
+      --surface: #111a2b;
+      --surface-light: #172338;
+      --text: #f4f7fb;
+      --muted: #a4b0c2;
+      --accent: #60e1d0;
+      --accent-dark: #193b43;
+      --border: rgba(188, 208, 230, .13);
+      --page-width: 1080px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(var(--page-width), calc(100% - 40px)); margin-inline: auto; }
+    .skip-link {
+      position: absolute;
+      top: -60px;
+      left: 16px;
+      z-index: 5;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: var(--background);
+    }
+    .skip-link:focus { top: 12px; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 17, 32, .92);
+      backdrop-filter: blur(12px);
+    }
+    .nav {
+      display: flex;
+      min-height: 68px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      color: var(--text);
+      font-size: 19px;
+      font-weight: 750;
+      letter-spacing: -.05em;
+      text-decoration: none;
+    }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 20px; }
+    .nav-links a, .social-links a {
+      color: var(--muted);
+      font-size: 14px;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+    .nav-links a:hover, .social-links a:hover { color: var(--accent); }
+
+    .hero {
+      position: relative;
+      display: grid;
+      min-height: 590px;
+      grid-template-columns: 1.15fr .85fr;
+      align-items: center;
+      gap: 56px;
+      overflow: hidden;
+      padding-block: 88px;
+      isolation: isolate;
+    }
+    .hero::before {
+      position: absolute;
+      z-index: -1;
+      top: 5%;
+      right: -10%;
+      width: 65%;
+      height: 90%;
+      background: radial-gradient(ellipse, rgba(47, 150, 151, .16), transparent 68%);
+      content: "";
+      pointer-events: none;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 14px var(--accent);
+      content: "";
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 680px;
+      margin-block: 22px 14px;
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.04;
+      letter-spacing: -.065em;
+      animation: rise-in .7s both;
+    }
+    h1 span { color: var(--accent); }
+    .hero-copy {
+      max-width: 510px;
+      margin-bottom: 28px;
+      color: var(--muted);
+      font-size: 18px;
+      animation: rise-in .7s .12s both;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; animation: rise-in .7s .2s both; }
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      font-size: 14px;
+      font-weight: 650;
+      text-decoration: none;
+      transition: transform .2s ease, border-color .2s ease, background .2s ease;
+    }
+    .button:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .button.primary { border-color: var(--accent); background: var(--accent); color: #0b1720; }
+    .button.primary:hover { background: #8af0e1; }
+
+    .visual {
+      position: relative;
+      display: grid;
+      min-height: 330px;
+      place-items: center;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: linear-gradient(145deg, rgba(23, 35, 56, .9), rgba(15, 25, 41, .8));
+      box-shadow: 0 24px 70px rgba(0, 0, 0, .2);
+      animation: rise-in .8s .15s both;
+    }
+    .visual::before, .visual::after {
+      position: absolute;
+      width: 190px;
+      height: 190px;
+      border: 1px solid rgba(96, 225, 208, .22);
+      border-radius: 50%;
+      content: "";
+      animation: orbit 18s linear infinite;
+    }
+    .visual::after {
+      width: 245px;
+      height: 245px;
+      border-color: rgba(96, 225, 208, .1);
+      animation-direction: reverse;
+    }
+    .chart {
+      z-index: 1;
+      display: flex;
+      height: 180px;
+      align-items: end;
+      gap: 12px;
+      padding: 0 24px 18px;
+      border-bottom: 1px solid rgba(96, 225, 208, .5);
+    }
+    .chart span {
+      width: 20px;
+      height: var(--height);
+      border-radius: 6px 6px 2px 2px;
+      background: linear-gradient(0deg, #287d7b, var(--accent));
+      transform-origin: bottom;
+      animation: grow .8s both, breathe 3s ease-in-out infinite alternate;
+      animation-delay: var(--delay), 1s;
+    }
+    .chart span:nth-child(2n) { opacity: .75; }
+    .visual-label {
+      position: absolute;
+      right: 22px;
+      bottom: 18px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    section.content-section { padding-block: 72px; }
+    .section-heading { margin-bottom: 28px; }
+    .section-heading .eyebrow { margin-bottom: 10px; }
+    h2 { margin-bottom: 0; font-size: clamp(28px, 4vw, 40px); line-height: 1.2; letter-spacing: -.045em; }
+    h3 { margin-bottom: 10px; font-size: 20px; line-height: 1.35; letter-spacing: -.025em; }
+    .muted { color: var(--muted); }
+    .about-grid, .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .panel, .project {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--surface);
+      padding: 24px;
+      transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+      animation: rise-in .6s both;
+    }
+    .panel:hover, .project:hover {
+      transform: translateY(-4px);
+      border-color: rgba(96, 225, 208, .45);
+      box-shadow: 0 16px 38px rgba(0, 0, 0, .16);
+    }
+    .panel p:last-child, .project p:last-child { margin-bottom: 0; }
+    .skill-list { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill {
+      padding: 8px 13px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      color: #d7e1eb;
+      font-size: 14px;
+      transition: transform .2s ease, border-color .2s ease;
+    }
+    .skill:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .project:nth-child(2) { animation-delay: .06s; }
+    .project:nth-child(3) { animation-delay: .12s; }
+    .project:nth-child(4) { animation-delay: .18s; }
+    .project:nth-child(5) { animation-delay: .24s; }
+    .project:nth-child(6) { animation-delay: .3s; }
+    .tag {
+      display: inline-block;
+      margin-bottom: 14px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .project .button { margin-top: 18px; }
+    .education { max-width: 720px; }
+    .contact { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .contact p { margin-bottom: 0; }
+    .social-links { display: flex; flex-wrap: wrap; gap: 16px; }
+    footer { padding-block: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+
+    @keyframes rise-in {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes grow { from { transform: scaleY(.1); } to { transform: scaleY(1); } }
+    @keyframes breathe { from { filter: brightness(.85); } to { filter: brightness(1.15); } }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+
+    @media (max-width: 720px) {
+      .wrap { width: min(var(--page-width), calc(100% - 32px)); }
+      .nav { align-items: flex-start; flex-direction: column; justify-content: center; gap: 4px; padding-block: 10px; }
+      .nav-links { gap: 6px 16px; }
+      .hero { min-height: auto; grid-template-columns: 1fr; gap: 36px; padding-block: 72px 48px; }
+      .visual { min-height: 260px; }
+      .visual::after { width: 210px; height: 210px; }
+      .visual::before { width: 160px; height: 160px; }
+      section.content-section { padding-block: 48px; }
+      .about-grid, .project-grid { grid-template-columns: 1fr; }
+      .contact { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
 </head>
 <body>
-<div class="cursor" id="cursor"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">AYUSH<span>.</span>K</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
 
-<nav style="position:fixed;top:0;left:0;right:0;z-index:50" class="px-5 py-4">
- <div class="mx-auto max-w-7xl glass rounded-full px-5 py-3 flex items-center justify-between">
-  <a href="#home" class="display font-bold text-white">AYUSH<span style="color:#00d4ff">.</span>K</a>
-  <div class="hidden lg:flex items-center gap-1">
-   <a class="px-4 py-2 text-sm text-slate-300 hover:text-white" href="#about">About</a>
-   <a class="px-4 py-2 text-sm text-slate-300 hover:text-white" href="#skills">Skills</a>
-   <a class="px-4 py-2 text-sm text-slate-300 hover:text-white" href="#projects">Projects</a>
-   <a class="px-4 py-2 text-sm text-slate-300 hover:text-white" href="#education">Education</a>
-   <a class="px-4 py-2 text-sm text-slate-300 hover:text-white" href="#contact">Contact</a>
-  </div>
-  <div class="flex items-center gap-3">
-   <a href="https://linkedin.com/in/ayush-kumar-3b8968292" target="_blank" class="hidden sm:block text-slate-300 hover:text-[#00d4ff]">LinkedIn</a>
-   <a href="https://github.com/ayushsingh76" target="_blank" class="hidden sm:block text-slate-300 hover:text-[#00d4ff]">GitHub</a>
-  </div>
- </div>
-</nav>
+  <main id="main">
+    <section class="hero wrap" id="home" aria-labelledby="hero-title">
+      <div>
+        <span class="eyebrow">Available for opportunities</span>
+        <h1 id="hero-title">Hi, I'm <span>Ayush Kumar</span></h1>
+        <p class="hero-copy">Data Analyst turning raw data into meaningful business insights with SQL, Python, Excel, and Power BI.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button" href="Ayush_Kumar_Resume.pdf" target="_blank" rel="noopener noreferrer">View resume</a>
+        </div>
+      </div>
+      <div class="visual" role="img" aria-label="Animated chart representing data analysis">
+        <div class="chart" aria-hidden="true">
+          <span style="--height:38%;--delay:.08s"></span>
+          <span style="--height:61%;--delay:.16s"></span>
+          <span style="--height:48%;--delay:.24s"></span>
+          <span style="--height:78%;--delay:.32s"></span>
+          <span style="--height:58%;--delay:.4s"></span>
+          <span style="--height:94%;--delay:.48s"></span>
+          <span style="--height:72%;--delay:.56s"></span>
+        </div>
+        <span class="visual-label">Data to decisions</span>
+      </div>
+    </section>
 
-<section id="home" class="relative min-h-screen flex items-center pt-28 pb-20">
- <div class="absolute inset-0 grid-bg"></div>
- <canvas id="bg3d" style="position:fixed;inset:0;z-index:0;pointer-events:none"></canvas>
- <div class="relative z-10 mx-auto max-w-7xl px-5 md:px-8 grid lg:grid-cols-2 gap-12 items-center">
-  <div>
-   <div class="glass inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs uppercase tracking-[.25em] text-cyan-200 reveal">Available for opportunities</div>
-   <h1 class="display mt-7 text-5xl sm:text-7xl lg:text-8xl font-bold leading-[.95] text-white reveal">HEY, I'M<br><span class="glow" style="background:linear-gradient(90deg,#00d4ff,#22d3ee,#8b5cff);-webkit-background-clip:text;background-clip:text;color:transparent">AYUSH KUMAR</span></h1>
-   <p class="display mt-7 text-lg md:text-xl uppercase tracking-[.18em] text-slate-300 reveal">Data Analyst</p>
-   <p class="mt-5 max-w-xl text-lg text-slate-400 reveal">Transforming Raw Data Into Meaningful Business Insights.</p>
-   <div class="mt-10 flex flex-wrap gap-4 reveal">
-    <a href="#projects" class="btn-primary">Explore My Work</a>
-    <a href="Ayush_Kumar_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-ghost">View Resume</a>
-   </div>
-  </div>
-  <div class="glass card reveal" style="min-height:380px">
-   <canvas id="hero3d" style="width:100%;height:380px;display:block"></canvas>
-  </div>
- </div>
-</section>
+    <section class="content-section" id="about">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">A little about me</span>
+          <h2>Turning data into decisions</h2>
+        </div>
+        <div class="about-grid">
+          <article class="panel">
+            <h3>Data Analyst</h3>
+            <p class="muted">I am a BCA graduate passionate about data analytics, business intelligence, and data visualization.</p>
+            <p class="muted">I enjoy turning raw, messy datasets into clear narratives that help people understand performance, customer behavior, and business opportunities.</p>
+          </article>
+          <article class="panel">
+            <h3>My journey</h3>
+            <p class="muted">From building a foundation in technology and databases to exploring SQL, Python, Excel, and Power BI, I focus on turning data into clear dashboards, insights, and business stories.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<section id="about" class="py-28">
- <div class="mx-auto max-w-7xl px-5 md:px-8">
-  <p class="text-center text-xs uppercase tracking-[.35em] text-[#00d4ff] reveal">About Me</p>
-  <h2 class="display mt-4 text-center text-4xl md:text-6xl font-bold text-white reveal">Turning Data Into Decisions</h2>
-  <div class="mt-14 grid lg:grid-cols-2 gap-8">
-   <div class="glass card reveal">
-    <h3 class="display text-2xl md:text-3xl font-semibold text-white">Data Analyst</h3>
-    <p class="mt-6 text-slate-300">I am a BCA graduate passionate about data analytics, business intelligence, and data visualization.</p>
-    <p class="mt-4 text-slate-300">I enjoy turning raw, messy datasets into clear narratives that help people understand performance, customer behavior, and business opportunities.</p>
-    <p class="mt-4 text-slate-300">My work focuses on SQL, Python, Power BI, Excel, data cleaning, exploratory data analysis, and dashboard storytelling.</p>
-   </div>
-   <div class="glass card reveal">
-    <h3 class="display text-2xl font-semibold text-white mb-8">My Journey</h3>
-    <div style="position:relative" class="space-y-8">
-     <div class="timeline-line"></div>
-     <div style="position:relative;padding-left:32px"><span class="dot"></span><p class="display text-lg font-semibold text-white">Foundation</p><p class="mt-2 text-sm text-slate-400">Developed an interest in technology, programming, and problem-solving.</p></div>
-     <div style="position:relative;padding-left:32px"><span class="dot"></span><p class="display text-lg font-semibold text-white">BCA Journey</p><p class="mt-2 text-sm text-slate-400">Pursued Bachelor of Computer Applications and built a foundation in computing and databases.</p></div>
-     <div style="position:relative;padding-left:32px"><span class="dot"></span><p class="display text-lg font-semibold text-white">Data Analytics</p><p class="mt-2 text-sm text-slate-400">Explored SQL, Python, Excel, Power BI, data cleaning, EDA, and visualization.</p></div>
-     <div style="position:relative;padding-left:32px"><span class="dot"></span><p class="display text-lg font-semibold text-white">Business Intelligence</p><p class="mt-2 text-sm text-slate-400">Focused on transforming data into clear dashboards, insights, and business stories.</p></div>
-    </div>
-   </div>
-  </div>
- </div>
-</section>
+    <section class="content-section" id="skills">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">What I work with</span>
+          <h2>Skills &amp; tools</h2>
+        </div>
+        <div class="skill-list" aria-label="Skills">
+          <span class="skill">Python</span>
+          <span class="skill">SQL</span>
+          <span class="skill">Power BI</span>
+          <span class="skill">Excel</span>
+          <span class="skill">Pandas</span>
+          <span class="skill">NumPy</span>
+          <span class="skill">Matplotlib</span>
+          <span class="skill">MySQL</span>
+          <span class="skill">Data Cleaning</span>
+          <span class="skill">Exploratory Data Analysis</span>
+          <span class="skill">Data Visualization</span>
+          <span class="skill">Business Intelligence</span>
+        </div>
+      </div>
+    </section>
 
-<section id="skills" class="py-28">
- <div class="mx-auto max-w-7xl px-5 md:px-8">
-  <p class="text-center text-xs uppercase tracking-[.35em] text-[#00d4ff] reveal">Technical Arsenal</p>
-  <h2 class="display mt-4 text-center text-4xl md:text-6xl font-bold text-white reveal">Skills & Tools</h2>
-  <div id="skillsGrid" class="mt-14 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6"></div>
- </div>
-</section>
+    <section class="content-section" id="projects">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">Selected work</span>
+          <h2>Data projects</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project">
+            <span class="tag">Python</span>
+            <h3>Gold Loan LTV Breach Early Warning</h3>
+            <p class="muted">Assess active gold loans against the 75% LTV cap, estimate exposed principal, and pinpoint which schemes, states, and branches are driving the risk.</p>
+            <a class="button" href="https://github.com/ayushsingh76/gold-loan-ltv-risk-analysis" target="_blank" rel="noopener noreferrer">View project</a>
+          </article>
+          <article class="project">
+            <span class="tag">Power BI</span>
+            <h3>Coffee Shop Sales &amp; Customer Behavior Analysis</h3>
+            <p class="muted">Understand sales performance, peak demand periods, popular products, and customer purchasing behavior.</p>
+            <a class="button" href="https://github.com/ayushsingh76/Coffee-Shop-Sales-Customer-Behavior-Analysis-Dashboard" target="_blank" rel="noopener noreferrer">View project</a>
+          </article>
+          <article class="project">
+            <span class="tag">SQL</span>
+            <h3>Retail Sales Analysis</h3>
+            <p class="muted">Analyze retail sales data to identify revenue drivers, product performance, and actionable sales trends.</p>
+            <a class="button" href="https://github.com/ayushsingh76/RETAIL-ANALYSIS" target="_blank" rel="noopener noreferrer">View project</a>
+          </article>
+          <article class="project">
+            <span class="tag">Excel</span>
+            <h3>Pizza Sales Analysis</h3>
+            <p class="muted">Understand which pizzas, sizes, and time periods contribute most to revenue and order volume.</p>
+            <a class="button" href="https://github.com/ayushsingh76/PIZZA-SALES" target="_blank" rel="noopener noreferrer">View project</a>
+          </article>
+          <article class="project">
+            <span class="tag">Power BI</span>
+            <h3>Motorola Sales Dashboard</h3>
+            <p class="muted">Create a clear dashboard view of sales performance to support monitoring and business analysis.</p>
+            <a class="button" href="https://github.com/ayushsingh76/motorola-sales-powerbi-dashboard" target="_blank" rel="noopener noreferrer">View project</a>
+          </article>
+          <article class="project">
+            <span class="tag">SQL</span>
+            <h3>Movie Data Analysis</h3>
+            <p class="muted">Explore movie datasets to identify patterns in ratings, genres, and other available movie attributes.</p>
+            <a class="button" href="https://github.com/ayushsingh76/movie-data-analysis-sql" target="_blank" rel="noopener noreferrer">View project</a>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<section id="projects" class="py-28">
- <div class="mx-auto max-w-7xl px-5 md:px-8">
-  <p class="text-center text-xs uppercase tracking-[.35em] text-[#00d4ff] reveal">Selected Work</p>
-  <h2 class="display mt-4 text-center text-4xl md:text-6xl font-bold text-white reveal">Data Projects</h2>
-  <div id="projectsGrid" class="mt-14 grid lg:grid-cols-2 gap-6"></div>
- </div>
-</section>
+    <section class="content-section" id="education">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">Education</span>
+          <h2>Academic foundation</h2>
+        </div>
+        <article class="panel education">
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p class="muted">Invertis University · 2023 — 2026</p>
+          <p class="muted">Built a foundation in computer applications, programming, databases, and analytical thinking.</p>
+        </article>
+      </div>
+    </section>
 
-<section id="education" class="py-28">
- <div class="mx-auto max-w-4xl px-5 md:px-8">
-  <p class="text-center text-xs uppercase tracking-[.35em] text-[#00d4ff] reveal">Education</p>
-  <h2 class="display mt-4 text-center text-4xl md:text-6xl font-bold text-white reveal">Academic Foundation</h2>
-  <div class="glass card mt-14 reveal">
-   <h3 class="display text-2xl font-bold text-white">Bachelor of Computer Applications (BCA)</h3>
-   <p class="mt-2 text-sm text-slate-400">Invertis University • 2023 — 2026</p>
-   <p class="mt-6 text-slate-300">Built a foundation in computer applications, programming, databases, and analytical thinking.</p>
-  </div>
- </div>
-</section>
+    <section class="content-section" id="contact">
+      <div class="wrap">
+        <div class="panel contact">
+          <div>
+            <span class="eyebrow">Let's connect</span>
+            <h2>Start a conversation</h2>
+            <p class="muted">Open to data analytics opportunities and collaborations.</p>
+          </div>
+          <div class="social-links">
+            <a href="https://linkedin.com/in/ayush-kumar-3b8968292" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/ayushsingh76" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="mailto:ayushsingh75599@gmail.com">Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<section id="contact" class="py-28">
- <div class="mx-auto max-w-7xl px-5 md:px-8">
-  <p class="text-center text-xs uppercase tracking-[.35em] text-[#00d4ff] reveal">Let’s Connect</p>
-  <h2 class="display mt-4 text-center text-4xl md:text-6xl font-bold text-white reveal">Start a Conversation</h2>
-  <div class="glass card mt-14 reveal text-center">
-   <h3 class="display text-3xl font-bold text-white">Let’s build insight together</h3>
-   <p class="mt-4 text-slate-400">Open to data analytics opportunities, collaborations, and meaningful conversations.</p>
-   <div class="mt-8 flex flex-wrap justify-center gap-4">
-    <a class="btn-ghost" href="https://linkedin.com/in/ayush-kumar-3b8968292" target="_blank">LinkedIn</a>
-    <a class="btn-ghost" href="https://github.com/ayushsingh76" target="_blank">GitHub</a>
-    <a class="btn-ghost" href="mailto:ayushsingh75599@gmail.com">Email</a>
-   </div>
-  </div>
- </div>
-</section>
-
-<footer class="border-t border-white/5 py-8 text-center text-xs text-slate-500">© <span id="year"></span> Ayush Kumar — Data Analyst</footer>
-
-<script>
-const skills=[
- {name:"Python",mark:"Py"},
- {name:"SQL",mark:"SQL"},
- {name:"Power BI",mark:"BI"},
- {name:"Excel",mark:"XL"},
- {name:"Pandas",mark:"Pd"},
- {name:"NumPy",mark:"Np"},
- {name:"Matplotlib",mark:"Mt"},
- {name:"MySQL",mark:"DB"},
- {name:"Data Cleaning",mark:"DC"},
- {name:"Exploratory Data Analysis",mark:"EDA"},
- {name:"Data Visualization",mark:"DV"},
- {name:"Business Intelligence",mark:"BI"}
-];
-const projects=[
- {title:"Gold Loan LTV Breach Early Warning",cat:"Python",problem:"Assess active gold loans against the 75% LTV cap, estimate exposed principal, and pinpoint which schemes, states, and branches are driving the risk.",tools:["Python","pandas","seaborn","Risk Analysis"],insights:["Measure the gold-rate drop against the 2026 peak and recalibrate current loan LTV.","Flag exposures above 75% and 80% to prioritise margin-call action.","Identify the branch, scheme, and state-level drivers behind the highest-risk portfolio segments."],link:"https://github.com/ayushsingh76/gold-loan-ltv-risk-analysis"},
- {title:"Coffee Shop Sales & Customer Behavior Analysis",cat:"Power BI",problem:"Understand sales performance, peak demand periods, popular products, and customer purchasing behavior.",tools:["Power BI","Data Cleaning","DAX","Data Visualization"],insights:["Identify high-performing products and sales periods.","Understand customer purchase patterns across time.","Surface opportunities for menu, staffing, and promotion decisions."],link:"https://github.com/ayushsingh76/Coffee-Shop-Sales-Customer-Behavior-Analysis-Dashboard"},
- {title:"Retail Sales Analysis",cat:"SQL",problem:"Analyze retail sales data to identify revenue drivers, product performance, and actionable sales trends.",tools:["SQL","MySQL","Data Analysis","Query Optimization"],insights:["Analyze revenue and sales trends across products and time.","Identify top-selling categories and products.","Support data-driven retail decision-making."],link:"https://github.com/ayushsingh76/RETAIL-ANALYSIS"},
- {title:"Pizza Sales Analysis",cat:"Excel",problem:"Understand which pizzas, sizes, and time periods contribute most to revenue and order volume.",tools:["Excel","Pivot Tables","Charts","Data Cleaning"],insights:["Identify best-selling pizza types and sizes.","Analyze order volume and revenue patterns.","Highlight opportunities for menu and operations planning."],link:"https://github.com/ayushsingh76/PIZZA-SALES"},
- {title:"Motorola Sales Dashboard",cat:"Power BI",problem:"Create a clear dashboard view of sales performance to support monitoring and business analysis.",tools:["Power BI","DAX","Dashboard Design","Data Visualization"],insights:["Monitor sales performance through interactive visuals.","Compare performance across relevant business dimensions.","Communicate insights through a clean dashboard experience."],link:"https://github.com/ayushsingh76/motorola-sales-powerbi-dashboard"},
- {title:"Movie Data Analysis",cat:"SQL",problem:"Explore movie datasets to identify patterns in ratings, genres, and other available movie attributes.",tools:["SQL","MySQL","Data Analysis","Data Visualization"],insights:["Analyze patterns across movie genres and ratings.","Explore relationships between available movie attributes.","Practice structured querying and analytical storytelling."],link:"https://github.com/ayushsingh76/movie-data-analysis-sql"}
-];
-document.getElementById('skillsGrid').innerHTML=skills.map(s=>`<article class="glass card skill-card reveal" data-tilt><span class="skill-mark" aria-hidden="true">${s.mark}</span><h3 class="display text-lg md:text-xl font-semibold text-white skill-name">${s.name}</h3></article>`).join('');
-document.getElementById('projectsGrid').innerHTML=projects.map(p=>`<article class="glass card reveal" data-tilt><span class="chip" style="color:#00d4ff;border-color:rgba(0,212,255,.3)">${p.cat}</span><h3 class="display mt-6 text-2xl md:text-3xl font-bold text-white">${p.title}</h3><p class="mt-4 text-slate-400">${p.problem}</p><div class="mt-6 flex flex-wrap gap-2">${p.tools.map(t=>`<span class="chip">${t}</span>`).join('')}</div><div class="mt-8"><a class="btn-primary" href="${p.link}" target="_blank" rel="noopener noreferrer">View Project</a></div></article>`).join('');
-document.getElementById('year').textContent=new Date().getFullYear();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
-if(!reducedMotion.matches&&matchMedia('(hover: hover) and (pointer: fine)').matches){document.querySelectorAll('[data-tilt]').forEach(card=>{card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.setProperty('--pointer-x',`${(x+.5)*100}%`);card.style.setProperty('--pointer-y',`${(y+.5)*100}%`);card.style.transform=`perspective(900px) rotateY(${x*12}deg) rotateX(${y*-12}deg) translateY(-6px)`});card.addEventListener('pointerleave',()=>card.style.removeProperty('transform'))})}
-const cursor=document.getElementById('cursor');if(!reducedMotion.matches)addEventListener('mousemove',e=>{cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px';cursor.classList.toggle('big',!!e.target.closest('a,button'))});
-function makeScene(id){
- const c=document.getElementById(id),s=new THREE.Scene();
- const cam=new THREE.PerspectiveCamera(42,c.clientWidth/c.clientHeight,.1,100);cam.position.z=7.4;
- const r=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:true});
- r.setPixelRatio(Math.min(devicePixelRatio||1,matchMedia('(max-width: 768px)').matches?1.25:1.6));r.setSize(c.clientWidth,c.clientHeight);
-
- const system=new THREE.Group();s.add(system);
- const core=new THREE.Group();system.add(core);
- const heart=new THREE.Mesh(new THREE.IcosahedronGeometry(.92,2),new THREE.MeshStandardMaterial({color:0x142d55,metalness:.72,roughness:.2,emissive:0x00bde8,emissiveIntensity:.42}));
- core.add(heart);
- const inner=new THREE.Mesh(new THREE.IcosahedronGeometry(.48,1),new THREE.MeshBasicMaterial({color:0x53e8ff,wireframe:true,transparent:true,opacity:.72}));
- core.add(inner);
- const crown=new THREE.Mesh(new THREE.OctahedronGeometry(1.12,1),new THREE.MeshBasicMaterial({color:0x8b5cff,wireframe:true,transparent:true,opacity:.34}));
- core.add(crown);
- const halo=new THREE.Mesh(new THREE.SphereGeometry(1.02,24,24),new THREE.MeshBasicMaterial({color:0x00d4ff,transparent:true,opacity:.035,side:THREE.BackSide}));
- core.add(halo);
-
- const orbitSpecs=[
-  {radius:1.72,color:0x00d4ff,tilt:[.92,.18,.12],speed:.014,phase:0},
-  {radius:2.08,color:0x9b7bff,tilt:[1.2,.84,-.28],speed:-.01,phase:2.1},
-  {radius:2.42,color:0x60e6ff,tilt:[.46,1.34,.3],speed:.007,phase:4.2}
- ];
- const orbiters=[];
- orbitSpecs.forEach(spec=>{
-  const path=new THREE.Group();path.rotation.set(...spec.tilt);system.add(path);
-  const track=new THREE.Mesh(new THREE.TorusGeometry(spec.radius,.009,6,160),new THREE.MeshBasicMaterial({color:spec.color,transparent:true,opacity:.42}));
-  path.add(track);
-  const satellite=new THREE.Group();path.add(satellite);
-  const node=new THREE.Mesh(new THREE.SphereGeometry(.075,16,16),new THREE.MeshStandardMaterial({color:spec.color,emissive:spec.color,emissiveIntensity:1.2,metalness:.3,roughness:.18}));
-  satellite.add(node);
-  const nodeHalo=new THREE.Mesh(new THREE.TorusGeometry(.13,.006,5,32),new THREE.MeshBasicMaterial({color:spec.color,transparent:true,opacity:.7}));
-  nodeHalo.rotation.x=1.1;satellite.add(nodeHalo);
-  orbiters.push({satellite,radius:spec.radius,speed:spec.speed,angle:spec.phase});
- });
-
- const bars=[],chart=new THREE.Group();chart.position.set(0,-1.82,.78);system.add(chart);
- const values=[.28,.45,.36,.68,.5,.88,.59,.78,.98,.67,.84],barColors=[0x087eae,0x0c9ac2,0x12b9da,0x25d1ed,0x4eddf4,0x8b5cff,0x9c7aff,0x7f6bf2,0x55a9ff,0x36caed,0x8b5cff];
- values.forEach((value,i)=>{
-  const bar=new THREE.Mesh(new THREE.BoxGeometry(.115,value,.1),new THREE.MeshStandardMaterial({color:barColors[i],emissive:barColors[i],emissiveIntensity:.42,metalness:.35,roughness:.3}));
-  bar.position.set((i-(values.length-1)/2)*.19,value/2,0);chart.add(bar);bars.push({bar,phase:i*.62,height:value});
- });
- const baseline=new THREE.Mesh(new THREE.BoxGeometry(2.18,.012,.08),new THREE.MeshBasicMaterial({color:0x54dfff,transparent:true,opacity:.55}));
- baseline.position.y=-.035;chart.add(baseline);
- const chartDots=new THREE.Group();chart.add(chartDots);
- values.forEach((value,i)=>{
-  const dot=new THREE.Mesh(new THREE.SphereGeometry(.025,8,8),new THREE.MeshBasicMaterial({color:0xb8f7ff}));
-  dot.position.set((i-(values.length-1)/2)*.19,value+.03,.07);chartDots.add(dot);
- });
-
- const pgeo=new THREE.BufferGeometry(),n=440,pos=new Float32Array(n*3);
- for(let i=0;i<n*3;i++)pos[i]=(Math.random()-.5)*13;
- pgeo.setAttribute('position',new THREE.BufferAttribute(pos,3));
- const pts=new THREE.Points(pgeo,new THREE.PointsMaterial({color:0x7dd3fc,size:.022,transparent:true,opacity:.58}));s.add(pts);
- s.add(new THREE.AmbientLight(0xffffff,.42));
- const l1=new THREE.PointLight(0x00d4ff,2.4,18);l1.position.set(3,3,4);s.add(l1);
- const l2=new THREE.PointLight(0x8b5cff,2,16);l2.position.set(-4,-2,-2);s.add(l2);
-
- let mx=0,my=0,time=0;
- addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
- let frameId=0;
- function renderFrame(){
-  frameId=0;if(document.hidden)return;
-  if(!reducedMotion.matches){
-   time+=.016;heart.rotation.y+=.003;heart.rotation.x+=.0015;inner.rotation.y-=.008;crown.rotation.y+=.004;crown.rotation.z-=.002;
-   system.rotation.y+=(mx*.22-system.rotation.y)*.025;system.rotation.x+=(my*-.14-system.rotation.x)*.025;
-   orbiters.forEach(item=>{item.angle+=item.speed;item.satellite.position.set(Math.cos(item.angle)*item.radius,Math.sin(item.angle)*item.radius,0)});
-   bars.forEach(item=>{item.bar.scale.y=1+Math.sin(time*1.35+item.phase)*.045;item.bar.position.y=item.height*item.bar.scale.y/2});
-   pts.rotation.y+=.00035;pts.rotation.x+=.00012;
-   cam.position.x+=(mx*.32-cam.position.x)*.025;cam.position.y+=(-my*.22-cam.position.y)*.025;
-  }
-  cam.lookAt(0,0,0);r.render(s,cam);
-  if(!reducedMotion.matches)frameId=requestAnimationFrame(renderFrame);
- }
- function updateAnimation(){
-  if(frameId){cancelAnimationFrame(frameId);frameId=0}
-  if(reducedMotion.matches){if(!document.hidden)renderFrame()}
-  else if(!document.hidden)frameId=requestAnimationFrame(renderFrame)
- }
- document.addEventListener('visibilitychange',updateAnimation);reducedMotion.addEventListener('change',updateAnimation);updateAnimation();
- addEventListener('resize',()=>{cam.aspect=c.clientWidth/c.clientHeight;cam.updateProjectionMatrix();r.setSize(c.clientWidth,c.clientHeight)});
-}
-function loadThreeD(){
- const script=document.createElement('script');
- script.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
- script.async=true;
- script.onload=()=>makeScene('hero3d');
- script.onerror=()=>console.error('Failed to load Three.js; the 3D scene is unavailable.');
- document.head.appendChild(script);
-}
-if('requestIdleCallback' in window)requestIdleCallback(loadThreeD,{timeout:1500});
-else setTimeout(loadThreeD,0);
-</script>
+  <footer>
+    <div class="wrap">© <span id="year">2026</span> Ayush Kumar · Data Analyst</div>
+  </footer>
 </body>
 </html>
